@@ -20,12 +20,12 @@ W3Panel administre un serveur d'hébergement depuis un navigateur, une API REST 
 
 ### Points forts
 
-- **Sites cloisonnés** : chaque site a son compte Linux, son PHP-FPM, son Redis et ses limites de ressources.
+- **Sites cloisonnés** : chaque site a son compte Linux, son PHP-FPM, ses limites de ressources et, à la demande, son Redis.
 - **Sécurité d'abord** : aucun service en root, pare-feu applicatif et antivirus intégrés, double authentification.
 - **Fiable** : création des sites et mises à jour avec retour arrière automatique en cas d'échec.
-- **Léger** : un seul binaire Go qui sert lui-même le panneau en HTTPS, sans dépendance lourde.
+- **Léger** : un seul binaire Go qui sert lui-même le panneau en HTTPS, sans serveur web devant.
 - **Prêt pour l'IA** : un assistant IA peut travailler sur un site par MCP, sans jamais obtenir plus de droits.
-- **Tout automatisable** : chaque action est aussi possible par l'API REST et la ligne de commande.
+- **Tout automatisable** : les actions courantes sont aussi possibles par l'API REST et la ligne de commande.
 - **Libre** : sous licence GPL-3.0.
 
 ### Fonctions
