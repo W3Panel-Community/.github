@@ -26,11 +26,28 @@
 ![OpenAPI](https://img.shields.io/badge/API-OpenAPI_3.1-6BA539?logo=openapiinitiative&logoColor=white)
 ![Langues](https://img.shields.io/badge/langues-33-informational)
 
+![WordPress](https://img.shields.io/badge/WordPress-WP--CLI-21759B?logo=wordpress&logoColor=white)
+![Composer](https://img.shields.io/badge/Composer-885630?logo=composer&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
+![rclone](https://img.shields.io/badge/rclone-S3_%7C_Drive_%7C_SFTP-3F79AD?logo=rclone&logoColor=white)
+![systemd](https://img.shields.io/badge/systemd-cgroups-30D475?logo=systemd&logoColor=white)
+![AppArmor](https://img.shields.io/badge/AppArmor-555)
+![arm64](https://img.shields.io/badge/arch-amd64_%7C_arm64-555)
+
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
+![Alpine.js](https://img.shields.io/badge/Alpine.js-8BC0D0?logo=alpinedotjs&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?logo=chartdotjs&logoColor=white)
+![xterm.js](https://img.shields.io/badge/xterm.js-terminal-222)
+![Swagger](https://img.shields.io/badge/Swagger_UI-85EA2D?logo=swagger&logoColor=black)
+
 </div>
 
 W3Panel administre un serveur d'hébergement depuis un navigateur, une API REST ou la ligne de commande.
 
 - **Sites** : PHP 5.6 à 8.5 (un PHP-FPM par site), WordPress, Node.js, Python, statiques, proxy inverse
+- **Applications** : WordPress (WP-CLI, multisite), Laravel, Symfony, Drupal, Joomla, CodeIgniter et d'autres modèles de vhost
 - **Serveur web** : nginx avec HTTP/3, cache de pages, plusieurs domaines par site
 - **Bases de données** : MariaDB, PostgreSQL, SQLite, avec Adminer intégré
 - **Cache** : Redis propre à chaque site
@@ -42,8 +59,13 @@ W3Panel administre un serveur d'hébergement depuis un navigateur, une API REST 
 - **Accès** : SSH, SFTP, FTPS
 - **Sauvegardes** : rclone (S3, Google Drive, SFTP), chiffrement `age`, instantanés cloud et ZFS
 - **Ressources** : limites de mémoire, de processeur et de disque par site (systemd)
+- **Cloudflare** : trafic limité à Cloudflare, adresse réelle des visiteurs
+- **Supervision** : tableau de bord du serveur et de chaque site, sonde de disponibilité des sites
+- **Alertes** : e-mail (SMTP, OAuth) et webhook signé : disque, mémoire, services, sites, sauvegardes
+- **Reprise** : un serveur perdu est recréé depuis sa sauvegarde distante
+- **Plateformes** : amd64 et arm64, paquet Debian
 - **Automatisation** : API REST (OpenAPI 3.1), CLI `wpanelctl`
-- **Interface** : 8 thèmes, 33 langues
+- **Interface** : 8 thèmes, 33 langues, adaptée au téléphone ; Tailwind CSS, Alpine.js, Vite
 
 ### Installation
 
