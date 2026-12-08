@@ -63,7 +63,7 @@ curl -fsSL https://w3panel.siladel.fr/release/install | sudo bash
 
 ### Liens
 
-[Code source](https://github.com/W3Panel-Community/w3panel) · [Versions](https://github.com/W3Panel-Community/w3panel/releases) · [Documentation](https://github.com/W3Panel-Community/w3panel/blob/main/W3Panel/docs/README.md)
+[Code source](https://github.com/W3Panel-Community/w3panel) · [Versions](https://github.com/W3Panel-Community/w3panel/releases) · [Documentation](https://github.com/W3Panel-Community/w3panel/blob/main/W3Panel/docs/fr/README.md)
 
 ---
 
