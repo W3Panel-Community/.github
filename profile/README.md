@@ -31,7 +31,7 @@
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
 ![rclone](https://img.shields.io/badge/rclone-S3_%7C_Drive_%7C_SFTP-3F79AD?logo=rclone&logoColor=white)
-![systemd](https://img.shields.io/badge/systemd-cgroups-30D475?logo=systemd&logoColor=white)
+![systemd](https://img.shields.io/badge/systemd-cgroups-30D475)
 ![AppArmor](https://img.shields.io/badge/AppArmor-555)
 ![arm64](https://img.shields.io/badge/arch-amd64_%7C_arm64-555)
 
