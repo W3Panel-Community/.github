@@ -2,67 +2,69 @@
 
 # W3Panel
 
-**Panneau d'hébergement web libre pour Debian 13 et Ubuntu 26.04, écrit en Go.**
+**English** · [Français](https://github.com/W3Panel-Community/.github/blob/main/profile/README.fr.md)
+
+**Free and open-source web hosting control panel for Debian 13 and Ubuntu 26.04, written in Go.**
 
 [![Version](https://img.shields.io/github/v/release/W3Panel-Community/w3panel?label=version)](https://github.com/W3Panel-Community/w3panel/releases/latest)
-[![Licence](https://img.shields.io/badge/licence-GPL--3.0--only-blue)](https://github.com/W3Panel-Community/w3panel/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/license-GPL--3.0--only-blue)](https://github.com/W3Panel-Community/w3panel/blob/main/LICENSE)
 ![Go](https://img.shields.io/badge/Go-1.26-00ADD8?logo=go&logoColor=white)
 ![Debian](https://img.shields.io/badge/Debian-13-A81D33?logo=debian&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-26.04_LTS-E95420?logo=ubuntu&logoColor=white)
 
 ![nginx](https://img.shields.io/badge/nginx-HTTP%2F3-009639?logo=nginx&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-5.6--8.5-777BB4?logo=php&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-assistants_IA-6E56CF?logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-AI_assistants-6E56CF?logo=anthropic&logoColor=white)
 
 </div>
 
-W3Panel administre un serveur d'hébergement depuis un navigateur, une API REST ou la ligne de commande.
+W3Panel manages a hosting server from a web browser, a REST API or the command line.
 
-### Points forts
+### Highlights
 
-- **Sites cloisonnés** : chaque site a son compte Linux, son PHP-FPM, ses limites de ressources et, à la demande, son Redis.
-- **Sécurité d'abord** : aucun service en root, pare-feu applicatif et antivirus intégrés, double authentification.
-- **Fiable** : création des sites et mises à jour avec retour arrière automatique en cas d'échec.
-- **Léger** : un seul binaire Go qui sert lui-même le panneau en HTTPS, sans serveur web devant.
-- **Prêt pour l'IA** : un assistant IA peut travailler sur un site par MCP, sans jamais obtenir plus de droits.
-- **Tout automatisable** : les actions courantes sont aussi possibles par l'API REST et la ligne de commande.
-- **Libre** : sous licence GPL-3.0.
+- **Isolated sites**: each site has its own Linux account, PHP-FPM pool, resource limits and, on demand, its own Redis.
+- **Security first**: no service runs as root, built-in web application firewall and antivirus, two-factor authentication.
+- **Reliable**: site creation and updates roll back automatically if something fails.
+- **Lightweight**: a single Go binary serves the panel over HTTPS by itself, with no web server in front.
+- **AI-ready**: an AI assistant can work on a site through MCP without ever gaining more rights.
+- **Automatable**: common actions are also available through the REST API and the command line.
+- **Free software**: licensed under GPL-3.0.
 
-### Fonctions
+### Features
 
-- **Sites** : PHP 5.6 à 8.5 (un PHP-FPM par site), WordPress, Node.js, Python, statiques, proxy inverse
-- **Applications** : WordPress (WP-CLI, multisite), Laravel, Symfony, Drupal, Joomla, CodeIgniter et d'autres modèles de vhost
-- **Serveur web** : nginx avec HTTP/3, cache de pages, plusieurs domaines par site
-- **Bases de données** : MariaDB, PostgreSQL, SQLite, avec Adminer intégré
-- **Cache** : Redis propre à chaque site
-- **Git** : GitHub, GitLab, Bitbucket ou serveur personnel
-- **MCP** : fichiers, bases et journaux d'un site ouverts à un assistant IA (Model Context Protocol), par jeton propre au site
-- **Console** : terminal du site dans le navigateur
-- **Certificats** : Let's Encrypt (HTTP-01, DNS-01 et ACME-DNS intégré)
-- **Sécurité** : ModSecurity et OWASP CRS, ClamAV, UFW, protection des connexions, double authentification
-- **Accès** : SSH, SFTP, FTPS
-- **Sauvegardes** : rclone (S3, Google Drive, SFTP), chiffrement `age`, instantanés cloud et ZFS
-- **Ressources** : limites de mémoire, de processeur et de disque par site (systemd)
-- **Cloudflare** : trafic limité à Cloudflare, adresse réelle des visiteurs
-- **Supervision** : tableau de bord du serveur et de chaque site, sonde de disponibilité des sites
-- **Alertes** : e-mail (SMTP, OAuth) et webhook signé : disque, mémoire, services, sites, sauvegardes
-- **Reprise** : un serveur perdu est recréé depuis sa sauvegarde distante
-- **Plateformes** : amd64 et arm64, paquet Debian
-- **Automatisation** : API REST (OpenAPI 3.1), CLI `wpanelctl`
-- **Interface** : 8 thèmes, 33 langues, adaptée au téléphone ; Tailwind CSS, Alpine.js, Vite
+- **Sites**: PHP 5.6 to 8.5 (one PHP-FPM per site), WordPress, Node.js, Python, static, reverse proxy
+- **Applications**: WordPress (WP-CLI, multisite), Laravel, Symfony, Drupal, Joomla, CodeIgniter and other vhost templates
+- **Web server**: nginx with HTTP/3, page cache, several domains per site
+- **Databases**: MariaDB, PostgreSQL, SQLite, with built-in Adminer
+- **Cache**: Redis per site
+- **Git**: GitHub, GitLab, Bitbucket or self-hosted
+- **MCP**: a site's files, databases and logs opened to an AI assistant (Model Context Protocol), with a token per site
+- **Console**: the site's terminal in the browser
+- **Certificates**: Let's Encrypt (HTTP-01, DNS-01 and built-in ACME-DNS)
+- **Security**: ModSecurity with OWASP CRS, ClamAV, UFW, login protection, two-factor authentication
+- **Access**: SSH, SFTP, FTPS
+- **Backups**: rclone (S3, Google Drive, SFTP), `age` encryption, cloud and ZFS snapshots
+- **Resources**: memory, CPU and disk limits per site (systemd)
+- **Cloudflare**: traffic restricted to Cloudflare, real visitor address
+- **Monitoring**: server and per-site dashboard, uptime probe for each site
+- **Alerts**: email (SMTP, OAuth) and signed webhook: disk, memory, services, sites, backups
+- **Recovery**: a lost server is rebuilt from its remote backup
+- **Platforms**: amd64 and arm64, Debian package
+- **Automation**: REST API (OpenAPI 3.1), `wpanelctl` CLI
+- **Interface**: 8 themes, 33 languages, mobile-friendly; Tailwind CSS, Alpine.js, Vite
 
 ### Installation
 
-Sur un serveur neuf, en root :
+On a fresh server, as root:
 
 ```bash
 curl -fsSL https://w3panel.siladel.fr/release/install | sudo bash
 ```
 
-### Liens
+### Links
 
-[Code source](https://github.com/W3Panel-Community/w3panel) · [Versions](https://github.com/W3Panel-Community/w3panel/releases) · [Documentation](https://github.com/W3Panel-Community/w3panel/blob/main/W3Panel/docs/README.md)
+[Source code](https://github.com/W3Panel-Community/w3panel) · [Releases](https://github.com/W3Panel-Community/w3panel/releases) · [Documentation (in French)](https://github.com/W3Panel-Community/w3panel/blob/main/W3Panel/docs/README.md)
 
 ---
 
-W3Panel est développé par **Siladel**.
+W3Panel is developed by **Siladel**.
