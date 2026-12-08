@@ -18,6 +18,18 @@
 
 W3Panel administre un serveur d'hébergement depuis un navigateur, une API REST ou la ligne de commande.
 
+### Points forts
+
+- **Sites cloisonnés** : chaque site a son compte Linux, son PHP-FPM, son Redis et ses limites de ressources.
+- **Sécurité d'abord** : aucun service en root, pare-feu applicatif et antivirus intégrés, double authentification.
+- **Fiable** : création des sites et mises à jour avec retour arrière automatique en cas d'échec.
+- **Léger** : un seul binaire Go qui sert lui-même le panneau en HTTPS, sans dépendance lourde.
+- **Prêt pour l'IA** : un assistant IA peut travailler sur un site par MCP, sans jamais obtenir plus de droits.
+- **Tout automatisable** : chaque action est aussi possible par l'API REST et la ligne de commande.
+- **Libre** : sous licence GPL-3.0.
+
+### Fonctions
+
 - **Sites** : PHP 5.6 à 8.5 (un PHP-FPM par site), WordPress, Node.js, Python, statiques, proxy inverse
 - **Applications** : WordPress (WP-CLI, multisite), Laravel, Symfony, Drupal, Joomla, CodeIgniter et d'autres modèles de vhost
 - **Serveur web** : nginx avec HTTP/3, cache de pages, plusieurs domaines par site
