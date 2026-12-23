@@ -16,6 +16,10 @@
 ![PHP](https://img.shields.io/badge/PHP-5.6--8.5-777BB4?logo=php&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-AI_assistants-6E56CF?logo=anthropic&logoColor=white)
 
+<br>
+
+<img src="https://raw.githubusercontent.com/W3Panel-Community/.github/main/profile/w3panel-dashboard.png" alt="W3Panel dashboard" width="860">
+
 </div>
 
 W3Panel manages a hosting server from a web browser, a REST API or the command line.
